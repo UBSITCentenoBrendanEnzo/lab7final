@@ -1,0 +1,68 @@
+/* src/app/app.css */
+
+/* Main Body to ensure professional look */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+}
+
+/* Header styling [cite: 1, 2, 3] */
+.main-header {
+  background-color: #264673; /* Dark blue background from reference */
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 4px solid #ffcc00; /* Yellow bottom border accent */
+}
+
+.main-header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.main-header p {
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Navbar styling [cite: 6, 28] */
+nav {
+  background-color: #1a2a3a; /* Dark gray/blue for navigation */
+  display: flex;
+  justify-content: center; /* Centers the links  */
+  gap: 25px; /* Spaces the links professionaly  */
+  padding: 0.8rem;
+}
+
+nav a {
+  color: #cccccc; /* Unselected link color */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+/* Highlights the currently active link  */
+nav a.active {
+  color: white;
+  background-color: #264673; /* Active state matching header */
+  border-bottom: 2px solid #ffcc00; /* Active indicator */
+}
+
+nav a:hover:not(.active) {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1); /* subtle hover effect */
+}
+
+/* Page content area padding [cite: 25, 28] */
+.content-area {
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  min-height: 80vh;
+}

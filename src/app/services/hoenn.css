@@ -1,0 +1,24 @@
+.gym-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  
+  .gym-card {
+    background: white;
+    border-radius: 8px;
+    border-top: 6px solid #ccc;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  
+    padding: 20px;
+  
+    height: 300px;
+    box-sizing: border-box;
+  
+    display: flex;
+    flex-direction: column;
+  }

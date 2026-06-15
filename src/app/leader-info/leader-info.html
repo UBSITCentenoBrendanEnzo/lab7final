@@ -1,0 +1,35 @@
+<div class="gym-card" [style.border-top-color]="leader.themeColor">
+  
+    <div class="card-body">
+      <h2 [style.color]="leader.themeColor" style="margin-top: 0;">{{ leader.name }}</h2>
+      <p><strong>Location:</strong> {{ leader.location }}</p>
+      <p><strong>Badge:</strong> {{ leader.badge }}</p>
+      <p><strong>Type:</strong> <span class="type-tag" [style.background-color]="leader.themeColor">{{ leader.type }}</span></p>
+      
+      <h3 style="margin-top: 15px; margin-bottom: 5px; font-size: 1.1rem;">Pokemon Team</h3>
+      <ul class="pokemon-list">
+        @for (poke of leader.pokemonTeam; track poke.name) {
+          <li>
+            {{ poke.name }}
+            <span class="level">Lv. {{ poke.level }}</span>
+          </li>
+        }
+      </ul>
+    </div>
+  
+    <div class="card-footer">
+      <button 
+        (click)="toggleMonologue()" 
+        [style.background-color]="leader.themeColor" 
+        style="color: white; border: none; padding: 8px 12px; border-radius: 4px; cursor: pointer; width: 100%; font-weight: bold;">
+        {{ showMonologue ? 'Hide Monologue' : 'Show Monologue' }}
+      </button>
+  
+      <div class="monologue-box" 
+           [style.visibility]="showMonologue ? 'visible' : 'hidden'"
+           [style.opacity]="showMonologue ? '1' : '0'">
+        "{{ leader.monologue }}"
+      </div>
+    </div>
+  
+  </div>

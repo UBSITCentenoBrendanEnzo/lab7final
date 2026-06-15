@@ -1,0 +1,6 @@
+<h1>Johto Region</h1>
+<div class="gym-container">
+  @for (leader of johtoLeaders; track leader.name) {
+    <app-leader-info [leader]="leader"></app-leader-info>
+  }
+</div>

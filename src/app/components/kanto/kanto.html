@@ -1,0 +1,6 @@
+<h1>Kanto Region</h1>
+<div class="gym-container">
+  @for (leader of kantoLeaders; track leader.name) {
+    <app-leader-info [leader]="leader"></app-leader-info>
+  }
+</div>

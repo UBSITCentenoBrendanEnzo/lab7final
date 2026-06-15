@@ -1,0 +1,18 @@
+<div class="mart-container">
+    <h2>Welcome to the PokéMart 🛒</h2>
+    
+    <div class="product-grid">
+      @for (item of items; track item.name) {
+        <div class="product-card">
+          <span class="icon">{{item.icon}}</span>
+          <h3>{{item.name}}</h3>
+          <p>Price: ${{item.price}}</p>
+          <button (click)="martService.addToCart(item)">Add to Cart</button>
+        </div>
+      }
+    </div>
+  
+    <div class="cart-summary">
+      <h3>Your Cart Total: ${{ martService.totalCost() }}</h3>
+    </div>
+  </div>

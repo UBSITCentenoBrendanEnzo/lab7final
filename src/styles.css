@@ -1,1 +1,28 @@
-/* You can add global styles to this file, and also import other style files */
+/* Each container forms its own independent row row */
+.gym-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  align-items: stretch;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+/* This is the secret: it lets the inner cards ignore the component wrapper and fill the grid naturally */
+app-kanto, app-johto, app-hoenn {
+  display: contents;
+}
+
+/* Individual card layout rules */
+.gym-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border-top: 6px solid #ccc;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  box-sizing: border-box;
+}
